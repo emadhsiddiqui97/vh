@@ -1,3 +1,7 @@
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
@@ -9,12 +13,3 @@ const nextConfig = {
 };
 
 export default nextConfig;
-
-// remotePatterns: [
-//   {
-//     protocol: 'https',
-//     hostname: 'getvininfo.ca',
-//     port: '',
-//     pathname: '/wp-content/uploads/2024/10/',
-//   },
-// ],
